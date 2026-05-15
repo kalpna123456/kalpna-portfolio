@@ -1,0 +1,250 @@
+*{
+    margin: 0;padding: 0;box-sizing: border-box;
+}
+body{
+    background-color: black;overflow-x: hidden;
+}      
+header{
+    padding: 20px 120px;display: flex;align-items: center;justify-content: space-between;color: white;background-color: black;position: fixed;top: 0;left: 0;width: 100%;
+}
+.logo{
+    font-size: 30px;color: #ccc;
+    animation: mylogo 3s linear infinite;
+}
+@keyframes mylogo{
+    0%{ display: none;}
+      25% { display: flex;}
+}
+.navbar a{
+    text-decoration: none;color:#ccc;margin: 15px;padding: 10px;border-radius: 5px;font-family: 'Times New Roman';font-size: 14px;  transition: 0.3s;position:relative;cursor: pointer;
+}
+
+.navbar a:hover{
+    background-color: rgb(3, 174, 242);transform: scale(1.4);color:#333;
+}
+/* sec-one */
+.sec-one{
+    color: white;display: flex;padding: 80px 120px;justify-content: space-evenly;align-items: center;line-height:1.4;
+}
+ .sec-one-text{
+   font-size: 30px; 
+}
+.sec-one-text h2{
+    color: #ccc;
+}
+.sec-one-text h1{
+    color:rgb(3, 174, 242) ;animation: myname 3s linear infinite;
+}
+@keyframes myname{
+    0%{ margin-left: 30px;}
+      25% { color: coral;}
+}
+.sec-one-text p{
+    font-size: 20px;font-family: 'Times New Roman';color:#ccc;
+}
+.learn-btn{
+    padding: 15px 30px;border-radius: 5px;border: 1px solid white;font-weight: bold;background: transparent;color:#ccc; transition: 0.3s;cursor: pointer;
+}
+.learn-btn:hover{
+    background-color:rgb(3, 174, 242);border: 2px solid coral;color: #333;
+}
+/* sec-two */
+.sec-two{
+    color: white;padding:10px 120px;
+}
+.sec-two-text{
+    text-align: center;padding: 40px;
+}
+.sec-two-text h1{
+    font-size: 30px;color:rgb(3, 174, 242) ;padding: 20px;display: inline-block;
+}
+
+.sec-two-text h1:hover{
+    text-decoration: underline coral;text-underline-position: under;
+}
+.sec-two-img img{
+    width: 300px;height: 250px;margin: 10px;
+}
+
+.sec-two-img{
+    display: flex;justify-content: center;align-items: center;flex-wrap: wrap;
+}
+/* sec-three */
+.sec-three{
+    color: white;display: flex;align-items: center;padding: 1px 120px;
+}
+.sec-three-head{
+    text-align: center;
+}
+.sec-three p{
+    color: #ccc;
+}
+.sec-three-head h1{
+    text-align: center;color: white;margin-top: 30px;font-size: 35px;color:rgb(3, 174, 242) ;display: inline-block;
+}
+.sec-three-head h1:hover{
+     text-decoration: underline coral;text-underline-position: under;
+}
+/* sec-for */
+.sec-for{
+    color: white;padding: 20px 120px;
+}
+.sec-for-text h1{
+    text-align: center;color: white;padding: 30px;font-size: 35px;color:rgb(3, 174, 242) ;display: inline-block;
+}
+.sec-for-text{
+    text-align: center;
+}
+
+.sec-for-text h1:hover{
+     text-decoration: underline coral;text-underline-position: under;
+}
+.sec-for-text-box{
+    color: white;border: 1px solid;padding: 0px;margin: 10px;text-align: center;
+    animation: myanimition 3s linear infinite;
+}
+/* .sec-for-text-box:hover{ */
+    /* box-shadow: 0px 10px 20px rgb(0, 0, 0,0.5);background-color:#333; */
+/* } */
+
+@keyframes  myanimition{
+        0%{background-color: rgb(25, 12, 12); color: #333;}
+        100%{background-color:#333 ; color: #d31212;}
+
+      }
+.sec-for-text-box-text{
+    padding: 30px;
+}
+.sec-for-text-box h2{
+     color: coral;margin-top: 10px;
+}
+.sec-for-text-box p{
+    color:#ccc;margin-top: 10px;
+}
+.sec-for-text-box-icon{
+    background-color: rgb(3, 174, 242);width: 100%;height: 50px;
+}
+.sec-for-part{
+ display:flex;justify-content: center;align-items: center;
+}
+/* sec-five */
+.sec-five-head h1{
+    text-align: center;color: white;margin: 30px;font-size: 35px;color:rgb(3, 174, 242) ;display: inline-block;
+}
+.sec-five-head{
+    text-align: center;
+}
+.sec-five-head h1:hover{
+     text-decoration: underline coral;text-underline-position: under;
+}
+.sec-five{
+    padding: 1px 120px;color: white;flex-wrap: wrap;
+}
+.sec-five p{
+    color: #ccc;
+}
+.sec-five h2{
+    color: coral;
+}
+.sec-five-img img{
+    width: 50px;
+}
+.sec-five-img{
+    margin: 20px;
+}
+.sec-five-part{
+     display: flex;justify-content: center;align-items: center;flex-wrap: wrap;text-align: center;line-height: 1.5;
+}
+/* .sec-five-text{
+    text-align: center;    
+} */
+ /* sec-six */
+ .sec-six h1{
+    text-align: center;margin-top: 30px;font-size: 35px;color:rgb(3, 174, 242) ;display: inline-block;
+ }
+ .sec-six h1:hover{
+     text-decoration: underline coral;text-underline-position: under;
+ }
+ .sec-six{
+    padding: 10px 120px;display: flex;justify-content: center;align-items: center;flex-direction: column;
+ }
+ .sec-six-text{
+     max-width: 500px;
+      margin: 10px auto;      
+      padding: 20px;
+      border-radius: 10px;
+      /* box-shadow: 0px 0px 10px rgba(0,0,0,0.1);background-color: rgb(176, 163, 163); */
+ }
+ label{
+    display: block;margin-top: 15px;font-weight: bold;color:#ccc;
+
+ }
+ .sec-six-text input{
+     width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+     
+ }
+ .sec-six-text textarea{
+     width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+       /* resize: none; */
+      height: 100px;
+    
+ }
+ .sms-btn{
+     background: #333;
+      color:#ccc;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 18px;
+      cursor: pointer;
+      margin-top: 20px;
+      width: 100%;transition: 0.3s;
+ }
+ .sms-btn:hover{
+    background-color:rgb(3, 174, 242);color: #333;
+ }
+ 
+ .footer{
+    background-color:silver;width: 100%;height: 200px;text-align: center;
+ }
+ .footer-part h1{
+  padding: 20px;
+ }
+ @media (max-width: 768px){
+   header{
+    flex-direction: column;width: 100%;padding: 40px;gap: 20px;
+   }
+   .navbar a{
+    gap: 10px;line-height: 3;
+   }
+   .sec-one{
+    flex-direction: column;margin-top: 200px;padding: 10px;text-align: center;
+   }
+   .sec-two{
+    flex-direction: column;padding: 10px;text-align: center;
+   }
+   .sec-three{
+    flex-direction: column;padding: 10px;text-align: center;
+   }
+   .sec-for-part{
+    flex-direction: column;text-align: center;
+   }
+   .sec-five{
+    flex-direction: column;padding: 10px;text-align: center;
+   }
+   .sec-six{
+    flex-direction: column;padding: 10px;text-align: center;
+   }
+
+    
+ }
